@@ -44,8 +44,6 @@ make install   # into ~/.local/opt/kwin-input, PREFIX=... to change
 because it hides the package's own and KWin then only trusts the copy in
 `~/.local/opt`.
 
-The `.desktop` file goes to `~/.local/share/applications`.
-
 ## Usage
 
 ```sh
