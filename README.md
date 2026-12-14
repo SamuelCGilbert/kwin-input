@@ -25,7 +25,7 @@ Download the package for your system from the
 install it, then log out and back in:
 
 ```sh
-sudo apt install ./kwin-input_*_amd64.deb      # Ubuntu 24.04 or newer, KDE neon, Debian 13
+sudo apt install ./kwin-input_*_amd64.deb      # Ubuntu 26.04 or newer, KDE neon
 sudo dnf install ./kwin-input-*.x86_64.rpm     # Fedora 43 or newer
 ```
 
@@ -68,7 +68,11 @@ you physically hold need the
 
 ## Limits
 
-- Only KDE Plasma 6. Tested on Plasma 6.8 (Wayland).
+- The keyboard commands need KWin 6.5 or newer (Debian 13 and Ubuntu 25.10 have older ones).
+- Shortcuts such as `key ctrl+a` need KWin 6.6.6 or newer. Before that, KWin drops
+  the held modifier and types a plain `a`. On Kubuntu 26.04, install the system
+  updates to get a fixed KWin. `kwin_wayland --version` shows yours.
+- Tested on KWin 6.6.7 and 6.8 (Wayland).
 - `type` only types characters that exist in the active keyboard layout.
 - Coordinates are logical, not physical pixels.
 
